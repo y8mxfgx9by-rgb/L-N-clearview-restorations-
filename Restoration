@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L&N ClearView Restoration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: black;
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+        }
+        section {
+            padding: 25px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: black;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        form button {
+            padding: 12px;
+            width: 100%;
+            background: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>L&N ClearView Restoration</h1>
+    <p>Professional Headlight Restoration • Mobile Service Available</p>
+</header>
+
+<section>
+    <h2>Our Services</h2>
+    <p>✔ Full Headlight Restoration</p>
+    <p>✔ UV Protection Sealant</p>
+    <p>✔ Mobile or Drop-Off Appointments</p>
+</section>
+
+<section>
+    <h2>Pricing</h2>
+    <p><strong>Full Restoration:</strong> $60</p>
+    <p><strong>Two Vehicles:</strong> $100</p>
+</section>
+
+<section>
+    <h2>About Us</h2>
+    <p>At L&N ClearView Restoration, we bring headlights back to life using professional tools, high-quality sealants, and a long-lasting process.
+       Fast, affordable, and fully mobile.</p>
+</section>
+
+<section>
+    <h2>Book an Appointment</h2>
+    <form action="mailto:noahallensalem@icloud.com, argy.luke556@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+        <input type="text" name="car" placeholder="Vehicle (ex: 2015 Honda Accord)" required>
+        <textarea name="message" placeholder="Preferred date/time" required></textarea>
+        <button type="submit">Book Now</button>
+    </form>
+</section>
+
+</body>
+</html>
